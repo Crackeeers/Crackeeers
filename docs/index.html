@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090a13">
+  <meta name="description" content="王炳然的实习作品集。浏览 Matchrip 个性化旅行推荐智能体、城际旅游数据研究，以及他在产品运营与数据分析中的实践。">
+  <meta property="og:title" content="王炳然 · AI 产品与数据分析作品集">
+  <meta property="og:description" content="从游客偏好到可解释的旅行推荐。查看代表项目、实习经历和个人简历。">
+  <meta property="og:type" content="website">
+  <title>王炳然 · AI 产品与数据分析作品集</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <meta name="renderer" content="webkit">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-work" viewBox="0 0 24 24"><path d="M3.5 7.5h6l2-2.5h4l2 2.5h3v11a1.5 1.5 0 0 1-1.5 1.5H5a1.5 1.5 0 0 1-1.5-1.5z"/><path d="M4 10h16"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4v13H7z"/><path d="M14 3.5v5h4M10 13h5m-5 3h5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4.5 16v3.5h15V16"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 7 5.5a1.6 1.6 0 0 0 2 0L20 7"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M15.5 5V4.5H4.5v11H5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0z"/><circle cx="12" cy="10" r="2.2"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="5" cy="17" r="2.5"/><circle cx="18.5" cy="6.5" r="2.5"/><path d="M7.5 17h7a3 3 0 0 0 0-6h-3a2.25 2.25 0 0 1 0-4.5h4.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 15.5h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6.5 6.5 11 11m0-11-11 11"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="14" rx="2.5"/><path d="m6 17-2.3-1.1a1.8 1.8 0 0 1-.9-2.1L6.2 3.6a1.7 1.7 0 0 1 2.1-1l8.5 2.6"/><path d="m14 11 .9 2.1 2.1.9-2.1.9L14 17l-.9-2.1L11 14l2.1-.9z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5m8-10 5 5-5 5m-3-14-2 18"/></symbol>
+    <symbol id="i-data" viewBox="0 0 24 24"><path d="M4 20V9m5 11V4m5 16v-7m5 7V7"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3m9 6h-3m-6 9v-3m-9-6h3"/></symbol>
+    <symbol id="i-plan" viewBox="0 0 24 24"><circle cx="6" cy="5.5" r="2.5"/><circle cx="18" cy="18.5" r="2.5"/><path d="M6 8v5a5.5 5.5 0 0 0 5.5 5.5H15M10 5.5h10M4 18.5h4"/></symbol>
+    <symbol id="i-fitness" viewBox="0 0 24 24"><path d="m7.5 15.5 8-8m-11 3 9 9m-3-15 9 9m-17-1 6 6m4-16 6 6"/></symbol>
+    <symbol id="i-game" viewBox="0 0 24 24"><path d="M7 7h10a3 3 0 0 1 3 2.5l1 6.7a2.4 2.4 0 0 1-4 2.1L14 16h-4l-3 2.3a2.4 2.4 0 0 1-4-2.1l1-6.7A3 3 0 0 1 7 7z"/><path d="M6.5 11.5h4m-2-2v4m6.5-2.5h.1m2.5 2h.1"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5zm4 3v4c4 3 8 3 12 0v-4m4-3v7"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M8 7V5a1.5 1.5 0 0 1 1.5-1.5h5A1.5 1.5 0 0 1 16 5v2M3 11c5 3 13 3 18 0m-9 1v2.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M3 5.5c4.2-1 6.5-.5 9 1 2.5-1.5 4.8-2 9-1v13c-4.2-1-6.5-.5-9 1-2.5-1.5-4.8-2-9-1zm9 1v13"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5M7 10h6m-3-3v6"/></symbol>
+  </svg>
+  <a href="#main" class="skip">跳到正文</a>
+  <header class="site-header">
+    <div class="nav-shell wrap">
+      <a href="#about" class="brand" aria-label="王炳然作品集首页"><img src="assets/mark.svg" alt="" width="36" height="36"><span>Bingran Wang<span class="brand-dot">.</span></span></a>
+      <nav class="nav-links" id="navigation" aria-label="主导航">
+        <a href="#about" aria-current="location">关于我</a><a href="#work">精选作品</a><a href="#journey">个人经历</a><a href="#skills">技能与兴趣</a>
+      </nav>
+      <div class="nav-actions"><a class="nav-contact" href="#contact"><svg class="icon"><use href="#i-mail"/></svg>联系我</a><button type="button" class="nav-toggle icon-button" aria-expanded="false" aria-controls="navigation" aria-label="展开导航"><svg class="icon"><use href="#i-menu"/></svg></button></div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="about" aria-labelledby="intro-title">
+      <div class="hero-atmosphere" aria-hidden="true"></div>
+      <div class="hero-content wrap">
+        <div class="hero-copy">
+          <div class="availability"><span class="status-light"></span>正在寻找 2027 实习机会</div>
+          <h1 id="intro-title"><span class="greeting">你好，我是</span><span class="display-name">王炳然<span class="name-dot">.</span></span></h1>
+          <p class="hero-role">AI 产品<span class="role-divider">/</span>数据分析</p>
+          <p class="hero-intro">南京师范大学本科，已推免至天津大学管理科学与工程。<br class="wide-break">我带队做了 Matchrip，让旅行推荐能说清理由，也能随偏好调整。</p>
+          <div class="hero-actions"><a class="button button-primary" href="#work"><svg class="icon"><use href="#i-work"/></svg>查看作品</a><a class="button button-glass" href="assets/wang-bingran-resume.pdf" download="王炳然-实习简历.pdf"><svg class="icon"><use href="#i-download"/></svg>下载简历</a></div>
+        </div>
+        <div class="portrait-scene">
+          <div class="portrait-stack">
+            <div class="portrait-back" aria-hidden="true"></div>
+            <figure class="portrait-card">
+              <picture class="portrait-picture"><source type="image/webp" srcset="assets/bingran.webp"><img class="portrait" src="assets/bingran.jpg" alt="王炳然的个人肖像" width="708" height="945" fetchpriority="high"></picture>
+              <figcaption><span class="portrait-signature" lang="en">Bingran Wang</span><span class="portrait-origin"><svg class="icon"><use href="#i-pin"/></svg>江苏 · 扬州</span></figcaption>
+            </figure>
+            <a href="#project-matchrip" class="project-float"><span class="float-icon"><svg class="icon"><use href="#i-route"/></svg></span><span><small>代表作品</small><strong>Matchrip</strong></span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="content-section work-section wrap" id="work" aria-labelledby="work-title">
+      <div class="section-heading"><div><h2 id="work-title">精选作品<span class="heading-dot">.</span></h2><p>一款可以亲自体验的智能体，一项从游记出发的数据研究。</p></div>
+        <div class="segment work-filter" aria-label="筛选作品"><button type="button" aria-pressed="true" data-filter="all">全部</button><button type="button" aria-pressed="false" data-filter="product">AI 产品</button><button type="button" aria-pressed="false" data-filter="research">数据研究</button></div>
+      </div>
+      <div class="projects">
+        <article class="project-card match-card" id="project-matchrip" data-kind="product">
+          <a href="#match-dialog" class="project-art match-art" data-case-link aria-label="查看 Matchrip 项目详情">
+            <span class="map-texture"></span><picture><source type="image/webp" srcset="assets/matchrip-globe.webp"><img class="match-orb" src="assets/matchrip-globe.jpg" alt="" loading="lazy" width="540" height="540"></picture>
+            <span class="art-body"><span class="art-icon"><svg class="icon"><use href="#i-route"/></svg></span><span class="art-word">Matchrip</span><span class="art-caption">个性化旅行推荐智能体</span></span>
+          </a>
+          <div class="project-body"><div class="project-meta"><span class="color-dot"></span>AI 产品<span class="meta-sep"></span>国家级大创第一负责人</div>
+            <h3>让精准升维为知心</h3><p>把游客偏好、预算和时间放进线路推荐，支持追问理由、对比路线和调整行程。</p>
+            <div class="project-links"><a class="text-link" href="#match-dialog" data-case-link>项目详情</a><a class="text-link secondary-link" href="matchrip-demo.html">站内演示</a><a class="text-link" href="https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-route"/></svg>体验智能体</a><a class="text-link secondary-link" href="https://github.com/Crackeeers/Crackeeers/tree/main/Matchrip" target="_blank" rel="noopener noreferrer">GitHub 源码</a></div></div>
+        </article>
+        <article class="project-card research-card" id="project-research" data-kind="research">
+          <a href="#research-dialog" class="project-art research-art" data-case-link aria-label="查看城际旅游联系研究详情">
+            <picture><source type="image/webp" srcset="assets/city-network.webp"><img class="network-art" src="assets/city-network.jpg" alt="" loading="lazy" width="1000" height="440"></picture>
+            <span class="art-body"><span class="art-icon"><svg class="icon"><use href="#i-data"/></svg></span><span class="art-word data-word">297<span> 城</span></span><span class="art-caption">中国城际旅游联系研究</span></span>
+          </a>
+          <div class="project-body"><div class="project-meta"><span class="color-dot"></span>数据研究<span class="meta-sep"></span>第一作者</div>
+            <h3>从游记看见城市之间的流动</h3><p>从 9,195 篇携程游记提取跨城行程链，分析哪些因素与城市间旅游联系的增长和下降有关。</p>
+            <div class="project-links"><a class="text-link" href="#research-dialog" data-case-link>研究详情</a></div></div>
+        </article>
+      </div><span class="sr-only" aria-live="polite" id="filter-status"></span>
+    </section>
+    <section class="content-section journey-section wrap" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading"><div><h2 id="journey-title">个人经历<span class="heading-dot">.</span></h2></div></div>
+      <div class="journey-grid">
+        <article class="panel experience"><div class="panel-title"><span class="icon-tile"><svg class="icon"><use href="#i-bag"/></svg></span><h3>实习经历</h3></div>
+          <div class="timeline"><div class="time-item"><span class="date">2026.02 — 2026.07</span><h4>产品运营实习生</h4><p class="organization">扬州中国青年旅行社有限公司</p>
+            <dl class="experience-details"><div><dt>用户需求</dt><dd>用大语言模型梳理游客咨询，把兴趣、预算和出行限制转成线路选择依据。</dd></div><div><dt>资源信息</dt><dd>用 SQL 汇总业务数据，用 Agent 采集景区开放、预约、票务和交通信息。</dd></div><div><dt>产品落地</dt><dd>参与产品策划、线路比较和文案撰写，与业务同事协调资源、调整方案。</dd></div></dl>
+          </div></div>
+        </article>
+        <article class="panel education"><div class="panel-title"><span class="icon-tile"><svg class="icon"><use href="#i-grad"/></svg></span><h3>教育背景</h3></div>
+          <div class="timeline"><div class="time-item"><span class="date">2027.09 — 2030.06 <span>预计</span></span><h4>天津大学</h4><p class="organization">管理科学与工程 · 硕士推免拟录取</p><p class="timeline-note">研究方向为信息管理与信息系统。</p></div>
+          <div class="time-item"><span class="date">2023.09 — 2027.06</span><h4>南京师范大学</h4><p class="organization">地理科学学院 · 本科在读</p><p class="timeline-note">以专业第二名推免。英语六级 567 分，雅思 6.5 分。</p></div></div>
+        </article>
+      </div>
+      <section class="honors" id="honors" aria-labelledby="honors-title">
+        <header class="honors-heading">
+          <h3 id="honors-title">荣誉与项目成果</h3>
+          <span>共 23 项</span>
+        </header>
+        <h4 class="honor-level" id="national-honors">国家级奖项<span>4 项</span></h4>
+        <ul class="honor-highlights" aria-labelledby="national-honors" role="list">
+          <li class="honor-record honor-highlight">
+            <strong class="honor-prize" title="国家级大学生创新训练计划项目">国家级大创结项</strong>
+            <span class="honor-name">基于文化深度体验的City Walk最优路径模型建构及设计开发</span>
+            <div class="honor-byline"><time class="honor-date" datetime="2026-06">2026.06</time><span>第一负责人 · 结项验收合格</span></div>
+          </li>
+          <li class="honor-record honor-highlight">
+            <strong class="honor-prize">全国金奖</strong>
+            <span class="honor-name">2025年大学生新文科实践创新大赛</span>
+            <div class="honor-byline"><time class="honor-date" datetime="2025-12">2025.12</time><span>经管法专业组 · 第一负责人</span></div>
+          </li>
+          <li class="honor-record honor-highlight">
+            <strong class="honor-prize">全国特等奖 · 总季军</strong>
+            <span class="honor-name">第三届中国大学生文商旅经营与策划虚拟仿真大赛</span>
+            <div class="honor-byline"><time class="honor-date" datetime="2025-08">2025.08</time><span>第一负责人</span></div>
+          </li>
+          <li class="honor-record honor-highlight">
+            <strong class="honor-prize">全国一等奖 · 总冠军</strong>
+            <span class="honor-name">第三届旅游地理本科生调研大赛</span>
+            <div class="honor-byline"><time class="honor-date" datetime="2026">2026 年</time><span>团队核心成员（排名第三）</span></div>
+          </li>
+        </ul>
+        <details class="honors-more" id="honors-more">
+          <summary><span class="more-closed">展开其余 19 项</span><span class="more-open">收起明细</span><i class="honor-chevron" aria-hidden="true"></i></summary>
+          <div class="honor-groups">
+            <section class="honor-group">
+              <h4>省级竞赛<span>3 项</span></h4>
+              <ul class="honor-rows" role="list">
+                <li class="honor-record">
+                  <div><span class="honor-name">2025年“数据要素×”大赛江苏分赛</span><span class="honor-detail">文化旅游赛道二等奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2025-10">2025.10</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">第十六届全国大学生数学竞赛</span><span class="honor-detail">江苏赛区二等奖 · 非数学 B 类 · 个人参赛</span></div>
+                  <time class="honor-date" datetime="2024-12">2024.12</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">“苏韵伊情·伊路有宁”短视频创意赛</span><span class="honor-detail">江苏省青春绽放奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2024-11">2024.11</time>
+                </li>
+              </ul>
+            </section>
+            <section class="honor-group">
+              <h4>校级与院级竞赛<span>7 项</span></h4>
+              <ul class="honor-rows" role="list">
+                <li class="honor-record">
+                  <div><span class="honor-name">中国大学生计算机设计大赛</span><span class="honor-detail">校级二等奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2026-06">2026.06</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">2026年全国大学生统计建模大赛</span><span class="honor-detail">校级优胜奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2026-05">2026.05</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学第七届大学生网络文化节</span><span class="honor-detail">原创校园歌曲三等奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2025-09">2025.09</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">第十九届“挑战杯”全国大学生课外学术科技作品竞赛</span><span class="honor-detail">南京师范大学校内选拔赛 · 红色专项赛道三等奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2025-08">2025.08</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学职业生涯规划大赛</span><span class="honor-detail">校级优秀奖 · 个人参赛</span></div>
+                  <time class="honor-date" datetime="2025-03">2025.03</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学暑期社会实践项目</span><span class="honor-detail">校级优秀调研报告奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2024-10">2024.10</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">第七届大学生科技节“塑梦红旅”红色旅游创意策划大赛</span><span class="honor-detail">南京师范大学地理科学学院二等奖 · 第一负责人</span></div>
+                  <time class="honor-date" datetime="2024-10">2024.10</time>
+                </li>
+              </ul>
+            </section>
+            <section class="honor-group">
+              <h4>个人荣誉<span>3 项</span></h4>
+              <ul class="honor-rows" role="list">
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学三好学生</span></div>
+                  <span class="honor-date">2025—2026 学年</span>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学三好学生</span></div>
+                  <span class="honor-date">2024—2025 学年</span>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学文体活动先进个人</span></div>
+                  <span class="honor-date">2023—2024 学年</span>
+                </li>
+              </ul>
+            </section>
+            <section class="honor-group">
+              <h4>奖学金<span>6 项</span></h4>
+              <ul class="honor-rows" role="list">
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学一等奖学金</span></div>
+                  <time class="honor-date" datetime="2026-11">2026.11</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学二等奖学金</span></div>
+                  <time class="honor-date" datetime="2026-05">2026.05</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学二等奖学金</span></div>
+                  <time class="honor-date" datetime="2025-12">2025.12</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学一等奖学金</span></div>
+                  <time class="honor-date" datetime="2025-05">2025.05</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学三等奖学金</span></div>
+                  <time class="honor-date" datetime="2024-12">2024.12</time>
+                </li>
+                <li class="honor-record">
+                  <div><span class="honor-name">南京师范大学三等奖学金</span></div>
+                  <time class="honor-date" datetime="2024-05">2024.05</time>
+                </li>
+              </ul>
+              <p class="honor-note">两次三等奖学金中，含一次新生奖学金。</p>
+            </section>
+          </div>
+        </details>
+      </section>
+    </section>
+    <section class="content-section skills-section wrap" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading"><div><h2 id="skills-title">技能与兴趣<span class="heading-dot">.</span></h2><p>抽一张卡，看看我用过的工具，或是工作之外的生活。</p></div></div>
+      <div class="skill-stage"><div class="deck-visual" aria-hidden="true"><div class="deck-shadow"></div><div class="deck-layer back-two"></div><div class="deck-layer back-one"></div><div class="deck-layer deck-face"><div class="deck-engraving"></div><span class="deck-mark">BW<span>.</span></span></div></div>
+        <div class="skill-reader"><div class="segment skill-filter" aria-label="选择卡牌类型"><button type="button" data-deck="all" aria-pressed="true">全部</button><button type="button" data-deck="skill" aria-pressed="false">技能</button><button type="button" data-deck="life" aria-pressed="false">兴趣</button></div>
+          <div class="skill-output" aria-live="polite" aria-atomic="true"><span class="skill-topic"><svg class="icon"><use id="skill-icon" href="#i-code"/></svg><span id="skill-type">技能卡</span></span><h3 id="skill-name">AI Agent 开发</h3><p id="skill-desc">我用 Claude Code、Codex 和 Python 搭建工作流，让游客的自然语言需求进入推荐流程。</p></div>
+          <div class="deck-controls"><button type="button" class="button button-glass" id="draw-card"><svg class="icon"><use href="#i-cards"/></svg>再抽一张</button><span id="deck-counter" aria-label="卡牌进度">1 / 6</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="contact-section wrap" id="contact" aria-labelledby="contact-title"><div class="contact-panel"><div><span class="availability"><span class="status-light"></span>开放实习机会</span><h2 id="contact-title">聊聊你的产品团队<span class="heading-dot">.</span></h2><p>我在寻找 AI 产品、策略产品和数据分析方向的实习。</p><a class="contact-address" href="mailto:10230805@njnu.edu.cn">10230805@njnu.edu.cn</a></div>
+      <div class="contact-actions"><a class="button button-primary" href="mailto:10230805@njnu.edu.cn"><svg class="icon"><use href="#i-mail"/></svg>写邮件给我</a><button type="button" id="copy-email" class="button button-glass"><svg class="icon"><use href="#i-copy"/></svg>复制邮箱</button><a href="assets/wang-bingran-resume.pdf" target="_blank" rel="noopener" class="contact-resume"><svg class="icon"><use href="#i-file"/></svg>查看简历 PDF</a></div><span id="copy-status" class="copy-status" role="status"></span></div>
+    </section>
+  </main>
+  <footer class="footer wrap"><span>© 2026 Bingran Wang</span><a href="#about">回到顶部</a></footer>
+  <section id="match-dialog" class="case-inline" tabindex="-1" aria-labelledby="match-title">
+    <div class="dialog-head"><span>AI 产品案例</span><a href="#project-matchrip" class="icon-button" data-close aria-label="关闭项目详情"><svg class="icon"><use href="#i-close"/></svg></a></div>
+    <div class="dialog-body"><div class="case-intro"><p class="case-period">2024.09 — 2026.06 · 国家级大创第一负责人</p><h2 id="match-title">Matchrip 旅行推荐智能体</h2><p>游客说“想在南京玩一天，喜欢文化和美食”时，系统要能给出可调整的行程，也要解释每一站为什么值得去。</p></div>
+      <div class="case-metrics"><div><strong>901</strong><span>项目数据覆盖景点</span></div><div><strong>53 万+</strong><span>游客网络评论</span></div><div><strong>21</strong><span>参与对比的模型</span></div></div>
+      <h3>我的工作</h3><p>我负责项目规划，提出了将多图关系与访问序列结合的推荐思路。在 Claude Code 和 Codex 的辅助下，我独立完成了模型设计、实验、前后端开发和智能体部署。团队成员协助收集数据、填报项目材料。</p>
+      <h3>产品如何做出推荐</h3><p>把游客偏好、预算、同伴和时长与景点供给相匹配。用户能查看每站的推荐理由，调整偏好后重新生成线路，还可以比较两条方案。项目数据另包含 1,873 份问卷和 910 条旅游轨迹。</p>
+      <div class="gallery"><div class="gallery-heading"><h3>产品实录</h3><span id="frame-counter">1 / 3</span></div><figure><picture><source id="frame-source" type="image/webp" srcset="assets/demo-preferences.webp"><img id="frame-image" src="assets/demo-preferences.jpg" alt="Matchrip 实际界面，收集游客出行偏好" width="1100" height="590" loading="lazy"></picture><figcaption id="frame-caption">填写出行偏好与约束</figcaption></figure><div class="gallery-controls" aria-label="查看产品界面"><button type="button" data-frame="0" aria-pressed="true">偏好采集</button><button type="button" data-frame="1" aria-pressed="false">路线地图</button><button type="button" data-frame="2" aria-pressed="false">推荐解释</button></div></div>
+      <h3>项目成果</h3><p>项目已完成国家级大创结项，并入选“数据要素×”典型场景项目。相关发明专利已公布。</p><div class="dialog-actions"><a class="button button-primary" href="matchrip-demo.html">查看站内演示</a><a class="button button-glass" href="https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#i-route"/></svg>体验智能体</a><a class="button button-glass" href="assets/matchrip-guide.pdf" target="_blank" rel="noopener"><svg class="icon"><use href="#i-book"/></svg>用户手册 PDF</a></div>
+    </div>
+  </section>
+  <section id="research-dialog" class="case-inline" tabindex="-1" aria-labelledby="research-title">
+    <div class="dialog-head"><span>数据研究案例</span><a href="#project-research" class="icon-button" data-close aria-label="关闭研究详情"><svg class="icon"><use href="#i-close"/></svg></a></div>
+    <div class="dialog-body"><div class="case-intro"><p class="case-period">2026.02 — 2026.07 · 第一作者</p><h2 id="research-title">中国城际旅游联系变化的影响因素及非对称性</h2><p>两座城市之间的旅游联系为什么会增强或减弱？我从游客实际经过的城市顺序入手，比较增长与下降是否受相同因素影响。</p></div>
+      <div class="case-metrics"><div><strong>9,195</strong><span>携程游记</span></div><div><strong>297</strong><span>覆盖城市</span></div><div><strong>5 年</strong><span>2020—2024 年数据</span></div></div>
+      <h3>从游记到季度网络</h3><p>我独立完成研究设计、数据处理与论文撰写。先构建辅助大语言模型提取访问顺序的工作流，再统一城市名称，按季度汇总有向的城际联系。</p><h3>分别解释增长和下降</h3><p>我用机器学习和 SHAP 分析前期联系频次、空间距离和城市条件与联系变化的关系，比较各因素在增长与下降中的重要性和非线性响应。</p><h3>研究进度</h3><p>论文已以第一作者投稿《地理研究》。项目封面的城市网络为示意图。</p>
+    </div>
+  </section>
+  <dialog id="case-modal" class="case-dialog"></dialog>
+</body>
+</html>

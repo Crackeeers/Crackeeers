@@ -1,0 +1,5 @@
+/* NNU旅行社 — 汇总入口（兼容旧引用） */
+@import url('/static/base.css');
+@import url('/static/home.css');
+@import url('/static/pages.css');
+@import url('/static/components.css');

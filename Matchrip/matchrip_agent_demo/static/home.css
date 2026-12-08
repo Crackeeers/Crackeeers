@@ -1,0 +1,148 @@
+/* ═══ HOME — Hero + Abilities + Cities ═══ */
+
+/* City Chip — 毛玻璃城市选择按钮 */
+.city-chip{
+  font-size:.85rem;font-weight:500;padding:8px 18px;
+  border-radius:980px;cursor:pointer;
+  background:var(--card);
+  backdrop-filter:var(--card-blur);-webkit-backdrop-filter:var(--card-blur);
+  border:1px solid var(--card-border);
+  box-shadow:var(--card-shadow),var(--card-inset);
+  color:var(--t2);
+  transition:all .3s var(--ease);
+}
+.city-chip:hover{
+  background:var(--card-h);
+  border-color:var(--card-border-h);
+  color:var(--t1);
+  box-shadow:var(--card-shadow-h),var(--card-inset);
+}
+.city-chip-active{
+  font-size:.85rem;font-weight:600;padding:8px 18px;
+  border-radius:980px;cursor:pointer;
+  background:var(--pri);color:var(--bg);
+  border:1px solid var(--pri);
+  box-shadow:0 2px 12px rgba(200,149,108,.25),var(--card-inset);
+  backdrop-filter:var(--card-blur);-webkit-backdrop-filter:var(--card-blur);
+  transition:all .3s var(--ease);
+}
+
+/* Hero Section — 主视觉焦点 */
+.hero-section{
+  text-align:center;padding:56px 0 40px;
+  position:relative;
+}
+.hero-section .hero-badge{
+  display:flex;align-items:center;gap:6px;justify-content:center;
+  font-size:.72rem;font-weight:500;color:var(--teal,#64D2FF);
+  background:rgba(100,210,255,.12);
+  border:.5px solid rgba(100,210,255,.25);
+  border-radius:980px;padding:4px 14px;margin:0 auto 16px;
+  width:fit-content;
+}
+.hero-dot{
+  width:6px;height:6px;border-radius:50%;background:var(--teal,#64D2FF);
+  animation:pulse 2s ease infinite;
+}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+
+.hero-title{
+  font-size:3.8rem;font-weight:800;color:var(--t1);
+  letter-spacing:-.05em;line-height:1;margin-bottom:4px;
+  font-family:'SF Pro Display','Inter','Noto Sans SC',-apple-system,sans-serif;
+  display:block;width:100%;
+}
+.hero-subtitle{
+  font-size:1.3rem;font-weight:500;color:var(--t2);
+  letter-spacing:-.02em;margin-bottom:12px;
+}
+.hero-desc{
+  font-size:1rem;font-weight:400;color:var(--t3);
+  line-height:1.5;max-width:400px;margin:0 auto 24px;
+}
+.hero-actions{
+  display:flex;gap:10px;justify-content:center;margin-bottom:24px;
+}
+.hero-example{
+  font-size:.82rem;color:var(--t4);
+  padding:6px 16px;
+  background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+  border:.5px solid var(--glass-border);border-radius:980px;
+  display:inline-block;box-shadow:var(--glass-inset);
+}
+.hero-stats{
+  display:flex;gap:40px;justify-content:center;margin-top:28px;
+}
+.stat-item{display:flex;flex-direction:column;align-items:center}
+.stat-num{font-size:1.8rem;font-weight:700;color:var(--t1);letter-spacing:-.03em;line-height:1.2}
+.stat-label{font-size:.68rem;font-weight:500;color:var(--t3);letter-spacing:.3px;text-transform:uppercase;margin-top:2px}
+
+/* Ability Grid — Agent 能力卡片 */
+.ability-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:32px;
+}
+.ability-card{
+  padding:20px 16px;text-align:center;
+  background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+  border:.5px solid var(--glass-border);border-radius:var(--r-l);
+  box-shadow:var(--glass-shadow),var(--glass-inset);
+  transition:all .3s var(--ease);
+}
+.ability-card:hover{
+  background:var(--glass-bg-h);border:.5px solid var(--glass-border-h);
+  box-shadow:var(--glass-shadow-h),var(--glass-inset);
+  transform:translateY(-2px);
+}
+.ability-icon{font-size:1.6rem;margin-bottom:10px;display:block}
+.ability-card h3{font-size:.88rem;font-weight:600;color:var(--t1);margin-bottom:6px;letter-spacing:-.02em}
+.ability-card p{font-size:.74rem;color:var(--t2);line-height:1.45}
+
+/* City Gallery */
+.city-gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0 28px;overflow:hidden;transform-style:flat;contain:paint}
+.city-card{position:relative;border-radius:var(--r-l);overflow:hidden;aspect-ratio:4/3;cursor:pointer;transition:all .4s var(--ease);box-shadow:var(--glass-shadow)}
+.city-card:hover{transform:translateY(-3px);box-shadow:var(--glass-shadow-h)}
+.city-card img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.city-card:hover img{transform:scale(1.04)}
+.city-card .city-label{position:absolute;bottom:0;left:0;right:0;padding:10px 12px;background:linear-gradient(transparent,rgba(0,0,0,.5));color:#fff;font-size:.84rem;font-weight:600}
+.city-card .city-label small{display:block;font-size:.64rem;font-weight:400;color:rgba(255,255,255,.7);margin-top:1px}
+
+/* Story Cards — Quick Start */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:28px}
+.story-card{
+  background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+  border:.5px solid var(--glass-border);border-radius:var(--r-l);
+  padding:22px;cursor:pointer;text-align:left;
+  box-shadow:var(--glass-shadow),var(--glass-inset);
+  transition:all .3s var(--ease);
+}
+.story-card:hover{background:var(--glass-bg-h);border:.5px solid var(--glass-border-h);box-shadow:var(--glass-shadow-h),var(--glass-inset);transform:translateY(-2px)}
+.story-card.full{grid-column:1/-1}
+.story-card h3{font-size:1rem;font-weight:600;color:var(--t1);margin:5px 0 4px;letter-spacing:-.02em}
+.story-card p{font-size:.78rem;color:var(--t2);margin-bottom:8px;line-height:1.5}
+.cta-arrow{font-size:.76rem;font-weight:500;color:var(--sys-blue);transition:letter-spacing .25s var(--ease)}
+.story-card:hover .cta-arrow{letter-spacing:1.5px}
+
+/* Process Flow */
+.process-flow{
+  display:flex;align-items:stretch;margin:16px 0 28px;
+  background:var(--glass-bg);backdrop-filter:var(--glass-blur);-webkit-backdrop-filter:var(--glass-blur);
+  border:.5px solid var(--glass-border);border-radius:var(--r-l);overflow:hidden;
+  box-shadow:var(--glass-shadow),var(--glass-inset);
+}
+.pf-step{flex:1;text-align:center;padding:18px 10px;position:relative}
+.pf-step:not(:last-child)::after{content:'';position:absolute;right:0;top:20%;height:60%;width:.33px;background:var(--sep)}
+.pf-step .overline{margin-bottom:5px;display:block;font-size:.58rem}
+.pf-step p{font-size:.76rem;color:var(--t2);line-height:1.4}
+.pf-arrow{display:none}
+
+/* Footer */
+.footer{text-align:center;padding:28px 0 20px;font-size:.76rem;color:var(--t4);margin-top:28px}
+
+/* ═══ Responsive ═══ */
+@media(max-width:768px){
+  .hero-title{font-size:2.8rem}
+  .hero-stats{gap:24px}
+  .ability-grid{grid-template-columns:1fr 1fr}
+  .city-gallery{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+}

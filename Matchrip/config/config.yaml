@@ -1,0 +1,177 @@
+# Matchrip 配置文件
+
+# 数据路径配置
+data:
+  poi_schema_file: "data/raw/POI 数据.xlsx"
+  user_visits_file: "data/raw/用户访问记录数据.xlsx"
+  output_dir: "output"
+  target_city: "CityA"
+
+# 特征提取配置
+features:
+  bin_size: 5  # 数值分箱数量
+  geo_precision: 8  # Geohash精度
+
+  # 编码器映射
+  encoder_groups:
+    user:
+      - userid
+      - time_spent
+      - date
+      - season
+      - city
+      - 历史访问景点
+      - 景点停留时间长
+      - 访问日期
+      - 访问城市
+
+    geo:
+      - longitude
+      - latitude
+      - Transportation Accessibility
+      - Distance from City Center
+      - 起点
+      - 终点
+      - 经度
+      - 纬度
+      - 交通通达度
+
+    culture:
+      - Cultural Attribute
+      - 文化属性
+      - 自然生态
+      - 历史人文
+      - 红色教育
+      - 科学技术
+      - 文学艺术
+      - 民族民俗
+      - 市井烟火
+      - 现代城市
+      - Art and Craft Culture
+      - Religious and Philosophical Culture
+      - Red and Revolutionary Culture
+      - Historical Capital Culture
+      - Leisure and Entertainment Culture
+      - Urban Life Culture
+      - Theme Park Culture
+      - Natural and Garden Culture
+      - Modern Science and Technology Culture
+
+    industry:
+      - Scenic Spot Grade
+      - Ticket Price
+      - grade
+      - ticket
+      - 门票价格
+      - 景区等级
+      - 旅游资源类型
+      - 资源类型
+
+    popularity:
+      - rating
+      - 评分
+      - 人气
+
+    cognitive:
+      - Leisure Value
+      - Shopping Value
+      - Entertainment Value
+      - Health & Wellness Value
+      - Cultural & Educational Value
+      - Novelty & Excitement
+      - 观赏性
+      - 娱乐性
+      - 逛购性
+      - 休闲性
+      - 康养性
+      - 文化教育性
+      - 新鲜刺激感
+
+    emotion:
+      - Pleasure
+      - Comfort
+      - Sense of Gain
+      - Scenic Value
+      - Cultivation (Refinement) Effect
+      - 舒适感
+      - 愉悦感
+      - 获得感
+      - 陶冶感
+
+# Funk-SVD 矩阵分解配置
+funk_svd:
+  k: 5  # 潜在因子维度
+  learning_rate: 0.01
+  regularization: 0.1
+  epochs: 10
+
+# 路线生成配置
+route_generation:
+  min_length: 6
+  max_length: 10
+  routes_per_user: 2
+  train_test_split: 0.8
+
+# Matchrip模型配置
+matchrip_model:
+  num_interest_tokens: null  # 将在运行时自动设置
+  embedding_dim_poi: 16
+  embedding_dim_cat: 8
+  hidden_dim: 128
+  learning_rate: 0.005
+  num_epochs: 50
+  gradient_clip: 1.0
+  epsilon: 1e-8
+
+# Grid-Based Beam Search配置
+beam_search:
+  beam_width: 5
+  length_range: [6, 12]
+
+# MARC轨迹分类器配置
+marc_classifier:
+  embedder_size: 64
+  merge_type: "concatenate"  # add, average, concatenate
+  rnn_cell: "lstm"  # lstm, gru
+  dropout: 0.5
+  hidden_units: 100
+  learning_rate: 0.001
+  batch_size: 64
+  epochs: 10
+  early_stopping_patience: 30
+  baseline_metric: "acc"
+  baseline_value: 0.5
+
+# 增强分析配置
+enhanced_analysis:
+  clustering:
+    max_clusters: 10
+    random_state: 42
+
+  association_rules:
+    min_support: 0.1
+    min_confidence: 0.3
+
+  poi_influence:
+    top_attributes: 10
+
+# 可视化配置
+visualization:
+  dpi: 300
+  figure_size: [12, 8]
+  font_size: 12
+  watermark: true
+  watermark_text: "Matchrip AI"
+
+  colors:
+    primary: "#2E86AB"
+    secondary: "#A23B72"
+    accent: "#F18F01"
+    success: "#44AF69"
+    warning: "#FC9E4F"
+    danger: "#D63230"
+    dark: "#2F2D2E"
+    light: "#F8F9FA"
+
+# 随机种子
+random_seed: 0

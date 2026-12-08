@@ -2,7 +2,7 @@
 
 南京师范大学本科生，已推免至天津大学管理科学与工程专业，研究方向为信息管理与信息系统。我关注 AI 产品和数据分析，尤其喜欢把真实的出行需求做成可以试用、评估和改进的产品。
 
-[个人作品集](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full) · [简历 PDF](https://modelscope.cn/studio/Crackers/Bingran-Portfolio/resolve/master/wang-bingran-resume.pdf?view=false) · [荣誉与项目成果](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full&app_path=%2Fhonors.html)
+[个人作品集](https://crackeeers.github.io/Crackeeers/) · [下载简历 PDF](https://crackeeers.github.io/Crackeeers/assets/wang-bingran-resume.pdf) · [荣誉与项目成果](https://crackeeers.github.io/Crackeeers/#honors) · [国内访问](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full)
 
 ## Matchrip 个性化旅游线路推荐智能体
 
@@ -10,7 +10,7 @@ Matchrip 从游客的偏好、预算和可用时间出发，在真实景点库�
 
 作为国家级大学生创新训练计划项目第一负责人，我设计了推荐模型，并在 Claude Code 和 Codex 的辅助下独立完成实验、前后端开发和智能体部署。团队成员协助收集数据和填报项目材料。
 
-[在线体验智能体](https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent) · [查看产品演示](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full&app_path=%2Fmatchrip-demo.html)
+[在线体验智能体](https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent) · [查看产品演示](https://crackeeers.github.io/Crackeeers/matchrip-demo.html) · [项目源码与模型](https://github.com/Crackeeers/Crackeeers/tree/main/Matchrip)
 
 ## 数据分析与实践
 

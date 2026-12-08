@@ -1,0 +1,27 @@
+/* Shiny Text — 缓慢发光呼吸效果 */
+.shiny-text{
+  display:inline-block;
+  color:rgba(255,255,255,.85);
+  -webkit-text-fill-color:rgba(255,255,255,.85);
+  animation:glowBreath 4s ease-in-out infinite;
+  filter:drop-shadow(0 0 18px rgba(100,210,255,.15));
+}
+.shiny-text-splash{
+  display:inline-block;
+  color:rgba(235,235,245,.85);
+  -webkit-text-fill-color:rgba(235,235,245,.85);
+  animation:glowBreath 4s ease-in-out infinite;
+  filter:drop-shadow(0 0 24px rgba(100,210,255,.2));
+}
+@keyframes glowBreath{
+  0%,100%{
+    filter:drop-shadow(0 0 12px rgba(100,210,255,.15));
+    color:rgba(255,255,255,.8);
+    -webkit-text-fill-color:rgba(255,255,255,.8);
+  }
+  50%{
+    filter:drop-shadow(0 0 32px rgba(100,210,255,.45)) drop-shadow(0 0 60px rgba(100,210,255,.2));
+    color:#fff;
+    -webkit-text-fill-color:#fff;
+  }
+}

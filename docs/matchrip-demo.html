@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#090a13">
+  <meta name="description" content="从偏好采集、路线地图到推荐解释，浏览王炳然团队的 Matchrip 旅行推荐产品实录。">
+  <title>Matchrip 产品实录 · 王炳然的作品集</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body class="demo-page">
+  <a class="skip" href="#demo-main">跳到正文</a>
+  <header class="demo-header demo-wrap">
+    <a class="brand" href="index.html" aria-label="王炳然作品集首页"><img src="assets/mark.svg" width="34" height="34" alt="">Bingran Wang<span class="brand-dot">.</span></a>
+    <a class="demo-back" href="index.html#project-matchrip">返回作品集</a>
+  </header>
+  <main id="demo-main" class="demo-wrap">
+    <div class="demo-intro">
+      <p class="demo-project">Matchrip · 个性化旅行推荐智能体</p>
+      <h1>让精准升维为知心</h1>
+      <p>从游客填写偏好，到在地图上查看路线，再到读懂每一站的推荐理由。下面是产品的三张实际界面。</p>
+      <nav class="demo-jumps" aria-label="演示内容">
+        <a href="#preferences">偏好采集</a><a href="#route">路线地图</a><a href="#explanation">推荐解释</a>
+      </nav>
+    </div>
+    <section class="demo-step" id="preferences" aria-labelledby="preferences-title">
+      <h2 id="preferences-title">偏好采集</h2>
+      <p>游客先告诉系统自己的兴趣、预算和出行时间。相同的目的地，可以有不同的行程安排。</p>
+      <figure><picture><source type="image/webp" srcset="assets/demo-preferences.webp"><img src="assets/demo-preferences.jpg" width="1360" height="763" alt="Matchrip 实际界面，填写游客的出行偏好与约束"></picture></figure>
+    </section>
+    <section class="demo-step" id="route" aria-labelledby="route-title">
+      <h2 id="route-title">路线地图</h2>
+      <p>生成行程后，游客可以在地图上对照景点的位置、停靠点和游览顺序。</p>
+      <figure><picture><source type="image/webp" srcset="assets/demo-route.webp"><img src="assets/demo-route.jpg" width="1360" height="763" loading="lazy" alt="Matchrip 实际界面，在地图中展示推荐线路及沿途停靠点"></picture></figure>
+    </section>
+    <section class="demo-step" id="explanation" aria-labelledby="explanation-title">
+      <h2 id="explanation-title">推荐解释</h2>
+      <p>游客可以查看推荐与自身偏好的匹配情况，决定保留哪些景点、哪些需求还想调整。</p>
+      <figure><picture><source type="image/webp" srcset="assets/demo-explanation.webp"><img src="assets/demo-explanation.jpg" width="1360" height="763" loading="lazy" alt="Matchrip 实际界面，查看推荐理由及游客偏好匹配结果"></picture></figure>
+    </section>
+    <div class="demo-actions">
+      <a class="button button-primary" href="assets/matchrip-guide.pdf">查看用户手册 PDF</a>
+      <a class="button button-glass" href="https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent" target="_blank" rel="noopener noreferrer">在 Hugging Face 体验智能体</a>
+    </div>
+  </main>
+  <footer class="demo-footer demo-wrap"><a href="index.html#work">返回精选作品</a><a href="#demo-main">回到顶部</a></footer>
+</body>
+</html>
