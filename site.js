@@ -32,7 +32,7 @@ function showSlide(button) {
 function setLanguage(en) {
   isEnglish = en
   document.documentElement.lang = en ? 'en' : 'zh-CN'
-  document.title = en ? (preview ? 'Bingran Wang · AI products and tourism geography' : 'Matchrip · Bingran Wang') : initialTitle
+  document.title = en ? (preview ? 'Bingran Wang · Information Management and Information Systems' : 'Matchrip · Bingran Wang') : initialTitle
   translations.forEach(update => update(en))
   localeButton.textContent = en ? '中文' : 'EN'
   localeButton.setAttribute('aria-label', en ? '切换到中文' : 'Switch to English')
