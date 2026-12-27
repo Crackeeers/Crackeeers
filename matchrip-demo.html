@@ -2,49 +2,54 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#090a13">
-  <meta name="description" content="从偏好采集、路线地图到推荐解释，浏览王炳然团队的 Matchrip 旅行推荐产品实录。">
-  <title>Matchrip 产品实录 · 王炳然的作品集</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcfcfa">
+  <meta name="description" content="王炳然与团队开发的 Matchrip 旅行推荐智能体，包含真实的偏好采集、路线地图和推荐解释界面。">
+  <title>Matchrip 产品实录 · 王炳然</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="demo.css">
+  <link rel="stylesheet" href="styles.css?v=27">
+  <link rel="stylesheet" href="demo.css?v=27">
+  <script src="site.js?v=27" defer></script>
 </head>
-<body class="demo-page">
-  <a class="skip" href="#demo-main">跳到正文</a>
-  <header class="demo-header demo-wrap">
-    <a class="brand" href="index.html" aria-label="王炳然作品集首页"><img src="assets/mark.svg" width="34" height="34" alt="">Bingran Wang<span class="brand-dot">.</span></a>
-    <a class="demo-back" href="index.html#project-matchrip">返回作品集</a>
+<body class="demo" id="top">
+  <a class="skip" href="#demo-main"><span data-en="Skip to content">跳到正文</span></a>
+  <header class="mast">
+    <div class="wrap topbar">
+      <a class="brand" href="index.html"><img src="assets/mark.svg" width="33" height="33" alt="">Bingran Wang</a>
+      <a class="back" href="index.html#project-matchrip">← <span data-en="Home">返回主页</span></a>
+      <button id="language" class="lang" type="button" hidden aria-label="Switch to English">EN</button>
+    </div>
   </header>
-  <main id="demo-main" class="demo-wrap">
+  <main id="demo-main" class="wrap">
     <div class="demo-intro">
-      <p class="demo-project">Matchrip · 个性化旅行推荐智能体</p>
-      <h1>让精准升维为知心</h1>
-      <p>从游客填写偏好，到在地图上查看路线，再到读懂每一站的推荐理由。下面是产品的三张实际界面。</p>
-      <nav class="demo-jumps" aria-label="演示内容">
-        <a href="#preferences">偏好采集</a><a href="#route">路线地图</a><a href="#explanation">推荐解释</a>
+      <p class="meta"><span data-en="National undergraduate innovation project · Travel recommendation">国家级大创 · 个性化旅行推荐智能体</span></p>
+      <h1>Matchrip</h1>
+      <p><span data-en="How do travel preferences turn into a route on a map? These three screenshots show how a traveler sets preferences, views a route and examines a recommendation.">一条推荐线路如何从出行偏好变成地图上的停靠点？以下三张产品截图记录了填写偏好、查看路线和理解推荐理由的过程。</span></p>
+      <nav class="links" aria-label="实录内容" data-label="Walkthrough">
+        <a href="#preferences">01　<span data-en="Preferences">偏好采集</span></a><a href="#route">02　<span data-en="Route map">路线地图</span></a><a href="#explanation">03　<span data-en="Explanation">推荐解释</span></a>
       </nav>
     </div>
-    <section class="demo-step" id="preferences" aria-labelledby="preferences-title">
-      <h2 id="preferences-title">偏好采集</h2>
-      <p>游客先告诉系统自己的兴趣、预算和出行时间。相同的目的地，可以有不同的行程安排。</p>
-      <figure><picture><source type="image/webp" srcset="assets/demo-preferences.webp"><img src="assets/demo-preferences.jpg" width="1360" height="763" alt="Matchrip 实际界面，填写游客的出行偏好与约束"></picture></figure>
+    <section id="preferences" class="block">
+      <h2><small>01</small><span data-en="Set travel preferences">填写出行偏好</span></h2>
+      <p><span data-en="Time, budget and companions shape a trip even when the destination is fixed. Travelers enter these constraints and choose activities they enjoy.">目的地相同，时间、预算和同行者也会不同。旅行者先填写这些条件，再选择感兴趣的活动。</span></p>
+      <a class="screen" href="assets/demo-preferences.jpg"><img src="assets/demo-preferences.jpg" width="1360" height="763" alt="查看原图，填写游客偏好与约束" data-alt="Full screenshot of the preferences form"></a>
     </section>
-    <section class="demo-step" id="route" aria-labelledby="route-title">
-      <h2 id="route-title">路线地图</h2>
-      <p>生成行程后，游客可以在地图上对照景点的位置、停靠点和游览顺序。</p>
-      <figure><picture><source type="image/webp" srcset="assets/demo-route.webp"><img src="assets/demo-route.jpg" width="1360" height="763" loading="lazy" alt="Matchrip 实际界面，在地图中展示推荐线路及沿途停靠点"></picture></figure>
+    <section id="route" class="block">
+      <h2><small>02</small><span data-en="Check the order of stops">核对游览顺序</span></h2>
+      <p><span data-en="The route map shows where the attractions are and in what order to visit them. Travelers can then decide what to change.">把推荐线路放到地图上，查看景点分布和访问次序，再决定是否调整当天的安排。</span></p>
+      <a class="screen" href="assets/demo-route.jpg"><img src="assets/demo-route.jpg" width="1360" height="763" loading="lazy" alt="查看原图，推荐路线与沿途停靠点" data-alt="Full screenshot of the route map"></a>
     </section>
-    <section class="demo-step" id="explanation" aria-labelledby="explanation-title">
-      <h2 id="explanation-title">推荐解释</h2>
-      <p>游客可以查看推荐与自身偏好的匹配情况，决定保留哪些景点、哪些需求还想调整。</p>
-      <figure><picture><source type="image/webp" srcset="assets/demo-explanation.webp"><img src="assets/demo-explanation.jpg" width="1360" height="763" loading="lazy" alt="Matchrip 实际界面，查看推荐理由及游客偏好匹配结果"></picture></figure>
+    <section id="explanation" class="block">
+      <h2><small>03</small><span data-en="Explore the reasons">了解推荐理由</span></h2>
+      <p><span data-en="Travelers can see how each stop fits their interests, compare alternatives or ask for a revised plan.">从推荐理由中判断哪些景点符合自己的偏好，再比较不同方案，或提出新的条件。</span></p>
+      <a class="screen" href="assets/demo-explanation.jpg"><img src="assets/demo-explanation.jpg" width="1360" height="763" loading="lazy" alt="查看原图，偏好匹配与推荐理由" data-alt="Full screenshot of the recommendation explanation"></a>
     </section>
     <div class="demo-actions">
-      <a class="button button-primary" href="assets/matchrip-guide.pdf">查看用户手册 PDF</a>
-      <a class="button button-glass" href="https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent" target="_blank" rel="noopener noreferrer">在 Hugging Face 体验智能体</a>
+      <a class="primary exit" href="https://huggingface.co/spaces/Crackeeers/NNU-Travel-Agent"><span data-en="Try Matchrip">体验智能体</span></a>
+      <a href="assets/matchrip-guide.pdf"><span data-en="Guide">用户手册</span> PDF</a>
+      <a class="exit" href="https://github.com/Crackeeers/Crackeeers/tree/main/Matchrip"><span data-en="Source code">项目源码</span></a>
     </div>
   </main>
-  <footer class="demo-footer demo-wrap"><a href="index.html#work">返回精选作品</a><a href="#demo-main">回到顶部</a></footer>
+  <footer class="wrap"><a href="index.html#work">← <span data-en="Selected work">返回项目与研究</span></a><a href="#top"><span data-en="Back to top">回到顶部</span> ↑</a></footer>
 </body>
 </html>
