@@ -1,12 +1,12 @@
 # 王炳然 · Bingran Wang
 
-I build travel recommenders and study how people move between cities. My work combines natural language processing, recommender systems and tourism geography.
+**天津大学 · 管理科学与工程（硕士推免拟录取）**　｜　信息管理与信息系统方向
 
-南京师范大学地理科学学院旅游管理本科在读，已获天津大学管理科学与工程硕士推免拟录取。我关注旅行者如何选择目的地、安排行程，以及推荐系统怎样解释每一次选择。
+I have a provisional offer for a master’s in Management Science and Engineering at Tianjin University. My focus is Information Management and Information Systems.
 
-[个人主页 · Website](https://crackeeers.github.io/Crackeeers/)　/　[English](https://crackeeers.github.io/Crackeeers/?lang=en)　/　[简历 PDF](https://crackeeers.github.io/Crackeeers/assets/wang-bingran-resume.pdf)　/　[邮箱](mailto:10230805@njnu.edu.cn)
+[个人主页 · Website](https://crackeeers.github.io/Crackeeers/)　/　[English](https://crackeeers.github.io/Crackeeers/?lang=en)　/　[简历 PDF](https://crackeeers.github.io/Crackeeers/assets/wang-bingran-resume.pdf?v=28)　/　[邮箱](mailto:10230805@njnu.edu.cn)
 
-## 项目与研究 · Selected work
+## 代表项目 · Selected projects
 
 ### [Matchrip](https://github.com/Crackeeers/Crackeeers/tree/main/Matchrip)　旅行推荐智能体
 
@@ -20,12 +20,8 @@ I build travel recommenders and study how people move between cities. My work co
 
 [使用示例](https://github.com/Crackeeers/Crackeeers/tree/main/skills/travelogue-itinerary-extraction#readme) · [六种方法精度对比](https://github.com/Crackeeers/Crackeeers/blob/main/skills/travelogue-itinerary-extraction/figures/accuracy.png) · [评测口径](https://github.com/Crackeeers/Crackeeers/blob/main/skills/travelogue-itinerary-extraction/references/evaluation.md) · [汇总数据](https://github.com/Crackeeers/Crackeeers/blob/main/skills/travelogue-itinerary-extraction/evals/benchmark.csv)
 
-### [中国城际旅游联系研究](https://crackeeers.github.io/Crackeeers/#research-dialog)　第一作者 · 《地理研究》在投
-
-从 9,195 篇携程游记中提取访问顺序，构建覆盖 297 座城市的季度有向网络。利用机器学习与 SHAP，比较空间距离、历史联系和城市条件与旅游联系增长、下降的关系。
-
 ---
 
-正在寻找 AI 产品、策略产品或数据分析实习。欢迎交流旅行推荐、智能体评测与旅游地理。
+正在寻找 AI 产品、策略产品或数据分析实习。欢迎交流推荐系统、智能体评测和 AI 产品设计。
 
 [教育与经历](https://crackeeers.github.io/Crackeeers/#journey) · [荣誉与成果](https://crackeeers.github.io/Crackeeers/#honors) · [国内访问](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full)

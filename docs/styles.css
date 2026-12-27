@@ -74,8 +74,8 @@ html[lang=en] h2 em {display:none}
 .project+.project,.entry+.entry {border-top:1px solid var(--rule)}
 .project:last-child,.entry:last-child {padding-bottom:0}
 .visual {margin-top:4px;min-width:0}
-.preview,.comparison,.network {display:block;overflow:hidden;border-radius:5px;position:relative;aspect-ratio:16/9}
-.preview img,.network img {width:100%;height:100%;object-fit:cover}
+.preview,.comparison {display:block;overflow:hidden;border-radius:5px;position:relative;aspect-ratio:16/9}
+.preview img {width:100%;height:100%;object-fit:cover}
 .slides {display:flex;align-items:center;justify-content:space-around;gap:4%;padding-top:6px}
 .slides button {flex:1;height:36px;color:var(--quiet);font-size:13px;border-bottom:2px solid transparent}
 .slides button[aria-pressed=true] {color:var(--green);border-bottom-color:var(--green);font-weight:650}
@@ -89,12 +89,6 @@ html[lang=en] h2 em {display:none}
 .lo,.hi {position:absolute;transform:translateX(-50%);font:600 9.4cqw/1 var(--serif);letter-spacing:-.03em}
 .lo {left:17.8%;top:48%}
 .hi {left:81.5%;top:45%}
-.network {background:#181a38;color:white}
-.network img {object-position:62% center}
-.network div {position:absolute;inset:0;padding:0 9%;display:flex;align-items:flex-start;flex-direction:column;justify-content:center;font-weight:400;line-height:1.3;background:linear-gradient(90deg,#14152abb,transparent 72%)}
-.network b {font:400 clamp(37px,4.25vw,53px)/1.05 var(--serif);letter-spacing:-.045em}
-.network span {font-size:16px;margin-top:3px}
-.network small {font-size:12.8px;color:#d2d7ed;margin-top:11px;letter-spacing:.07em}
 .copy h3 {font-size:23px;margin:6px 0 10px;letter-spacing:-.01em}
 .copy h3 a {color:inherit}
 .meta {font-size:13.6px;font-weight:550;line-height:1.6;letter-spacing:.025em;color:var(--green)}
@@ -180,8 +174,6 @@ footer {border-top:1px solid var(--rule);padding-block:23px 30px;font-size:14px;
   .links {gap:3px 19px}
   .links a {line-height:2.55}
   .slides button,summary {min-height:40px}
-  .network b {font-size:55px}
-  .network span {font-size:17px}
   .entry {display:block;padding:18px 0}
   .period {margin-bottom:6px}
   .period small {display:inline;margin-left:5px}
@@ -202,7 +194,6 @@ footer {border-top:1px solid var(--rule);padding-block:23px 30px;font-size:14px;
   html[lang=en] h1 em {font-size:clamp(26px,7.7vw,35px)}
   .quicklinks {font-size:14px;gap:10px 17px}
   .quicklinks .primary {padding-inline:12px}
-  .network b {font-size:47px}
   .copy h3 {font-size:21px}
   .honor-rows .honor-record {display:block}
   .honor-rows .honor-date {display:block;margin-top:5px}
