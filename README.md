@@ -4,7 +4,7 @@
 
 I have a provisional offer for a master’s in Management Science and Engineering at Tianjin University. My focus is Information Management and Information Systems.
 
-[个人主页 · Website](https://crackeeers.github.io/Crackeeers/)　/　[English](https://crackeeers.github.io/Crackeeers/?lang=en)　/　[简历 PDF](https://crackeeers.github.io/Crackeeers/assets/wang-bingran-resume.pdf?v=28)　/　[邮箱](mailto:10230805@njnu.edu.cn)
+[个人主页 · Website](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full)　/　[English](https://crackeeers.github.io/Crackeeers/?lang=en)　/　[简历 PDF](https://crackeeers.github.io/Crackeeers/assets/wang-bingran-resume.pdf?v=28)　/　[邮箱](mailto:10230805@njnu.edu.cn)
 
 ## 代表项目 · Selected projects
 
@@ -24,4 +24,4 @@ I have a provisional offer for a master’s in Management Science and Engineerin
 
 正在寻找 AI 产品、策略产品或数据分析实习。欢迎交流推荐系统、智能体评测和 AI 产品设计。
 
-[教育与经历](https://crackeeers.github.io/Crackeeers/#journey) · [荣誉与成果](https://crackeeers.github.io/Crackeeers/#honors) · [国内访问](https://www.modelscope.cn/studios/Crackers/Bingran-Portfolio?mode=full)
+[教育与经历](https://crackeeers.github.io/Crackeeers/#journey) · [荣誉与成果](https://crackeeers.github.io/Crackeeers/#honors) · [备用主页](https://crackeeers.github.io/Crackeeers/)
