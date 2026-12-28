@@ -1,6 +1,6 @@
 # 王炳然 · Bingran Wang
 
-**天津大学 · 管理科学与工程（硕士推免拟录取）**　｜　信息管理与信息系统方向
+**天津大学 · 管理科学与工程**　｜　信息管理与信息系统方向
 
 I have a provisional offer for a master’s in Management Science and Engineering at Tianjin University. My focus is Information Management and Information Systems.
 
